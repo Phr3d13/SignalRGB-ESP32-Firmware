@@ -1,0 +1,11 @@
+{
+  "name": "ESP32 LED Controller",
+  "type": "network",
+  "protocol": "udp",
+  "port": 7777,
+  "description": "Controls WS2812B LEDs via ESP32 firmware.",
+  "author": "Phr3d13",
+  "icon": "esp32.png",
+  "led_count": 30,
+  "led_type": "ws2812b"
+}
