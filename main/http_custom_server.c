@@ -4,6 +4,8 @@
 #include <arpa/inet.h>
 #include "esp_log.h"
 
+#include "esp_wifi.h"
+
 #define HTTP_PORT 80
 #define HTTP_MAX_REQ_SIZE 1024
 static const char *TAG = "http_custom";

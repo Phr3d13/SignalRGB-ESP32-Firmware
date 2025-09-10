@@ -1,0 +1,20 @@
+# Ignore build output and IDE files
+build/
+*.pyc
+*.log
+*.elf
+*.bin
+*.map
+*.dmp
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.so
+*.swp
+*.swo
+*.DS_Store
+.vscode/
+.idea/
+__pycache__/
